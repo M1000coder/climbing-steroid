@@ -1,0 +1,186 @@
+[
+  {
+    "name": "Rope length needed",
+    "unit": "m",
+    "fields": [
+      {
+        "label": "Route height (m)",
+        "default": 28.0
+      },
+      {
+        "label": "Slack+ knots (m)",
+        "default": 4.0
+      }
+    ],
+    "expr": "(a+b)*2"
+  },
+  {
+    "name": "Quickdraws needed",
+    "unit": "draws",
+    "fields": [
+      {
+        "label": "Bolts",
+        "default": 14.0
+      },
+      {
+        "label": "Spares",
+        "default": 2.0
+      }
+    ],
+    "expr": "a+b"
+  },
+  {
+    "name": "Fall factor",
+    "unit": "factor",
+    "fields": [
+      {
+        "label": "Fall distance (m)",
+        "default": 4.0
+      },
+      {
+        "label": "Rope out (m)",
+        "default": 18.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Hangboard load",
+    "unit": "kg",
+    "fields": [
+      {
+        "label": "Body weight (kg)",
+        "default": 72.0
+      },
+      {
+        "label": "Added (kg)",
+        "default": 10.0
+      }
+    ],
+    "expr": "a+b"
+  },
+  {
+    "name": "Finger strength ratio",
+    "unit": "% body weight",
+    "fields": [
+      {
+        "label": "Hang load (kg)",
+        "default": 88.0
+      },
+      {
+        "label": "Body weight (kg)",
+        "default": 72.0
+      }
+    ],
+    "expr": "a/b*100"
+  },
+  {
+    "name": "Session volume",
+    "unit": "moves",
+    "fields": [
+      {
+        "label": "Routes",
+        "default": 8.0
+      },
+      {
+        "label": "Moves/route",
+        "default": 28.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Grade progress",
+    "unit": "grades/year",
+    "fields": [
+      {
+        "label": "Start grade number",
+        "default": 12.0
+      },
+      {
+        "label": "Now grade number",
+        "default": 15.0
+      },
+      {
+        "label": "Years",
+        "default": 2.0
+      }
+    ],
+    "expr": "(b-a)/c"
+  },
+  {
+    "name": "Chalk monthly",
+    "unit": "g/month",
+    "fields": [
+      {
+        "label": "Sessions/week",
+        "default": 3.0
+      },
+      {
+        "label": "g/session",
+        "default": 18.0
+      }
+    ],
+    "expr": "a*b*4.33"
+  },
+  {
+    "name": "Shoe resole value",
+    "unit": "\u20ac/session",
+    "fields": [
+      {
+        "label": "Resole (\u20ac)",
+        "default": 45.0
+      },
+      {
+        "label": "Sessions gained",
+        "default": 90.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Approach time",
+    "unit": "minutes",
+    "fields": [
+      {
+        "label": "Distance (km)",
+        "default": 1.8
+      },
+      {
+        "label": "Speed (km/h)",
+        "default": 3.6
+      }
+    ],
+    "expr": "a/b*60"
+  },
+  {
+    "name": "Rest between attempts",
+    "unit": "minutes",
+    "fields": [
+      {
+        "label": "Attempt (min)",
+        "default": 4.0
+      },
+      {
+        "label": "Rest ratio",
+        "default": 4.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Gym cost per visit",
+    "unit": "\u20ac/visit",
+    "fields": [
+      {
+        "label": "Monthly (\u20ac)",
+        "default": 55.0
+      },
+      {
+        "label": "Visits/month",
+        "default": 10.0
+      }
+    ],
+    "expr": "a/b"
+  }
+]
